@@ -1,0 +1,173 @@
+{
+ "header": {
+  "gtfs_realtime_version": "2.0",
+  "incrementality": 0,
+  "timestamp": 1798073470
+ },
+ "entity": [
+  {
+   "id": "52897",
+   "is_deleted": false,
+   "trip_update": null,
+   "vehicle": null,
+   "alert": {
+    "active_period": [
+     {
+      "start": 1779480000,
+      "end": 32503698000
+     }
+    ],
+    "informed_entity": [
+     {
+      "agency_id": "",
+      "route_id": "06",
+      "route_type": 0,
+      "trip": null,
+      "stop_id": "BASEWEL3",
+      "direction_id": 0
+     }
+    ],
+    "cause": 10,
+    "effect": 9,
+    "url": null,
+    "header_text": {
+     "translation": [
+      {
+       "text": "STOP CLOSURE",
+       "language": "en"
+      }
+     ]
+    },
+    "description_text": {
+     "translation": [
+      {
+       "text": "The following stops will be closed:\r\nBase Line west of Wellington EB\r\n\r\n Alternate stops can be found at:\r\n Baseline east of Balderstone EB (Temp Stop)\r\n",
+       "language": "en"
+      }
+     ]
+    },
+    "tts_header_text": {
+     "translation": [
+      {
+       "text": "STOP CLOSURE",
+       "language": "en"
+      }
+     ]
+    },
+    "tts_description_text": {
+     "translation": [
+      {
+       "text": "Stop Closure on Route 06 SOUTHBOUND at ---",
+       "language": "en"
+      }
+     ]
+    },
+    "severity_level": 3,
+    "image": null,
+    "image_alternative_text": null,
+    "cause_detail": {
+     "translation": [
+      {
+       "text": "Construction",
+       "language": "en"
+      }
+     ]
+    },
+    "effect_detail": {
+     "translation": [
+      {
+       "text": "Stop Moved",
+       "language": "en"
+      }
+     ]
+    }
+   },
+   "shape": null,
+   "trip": null,
+   "route": null,
+   "stop": null
+  },
+  {
+   "id": "56331",
+   "is_deleted": false,
+   "trip_update": null,
+   "vehicle": null,
+   "alert": {
+    "active_period": [
+     {
+      "start": 1787236560,
+      "end": 32503698000
+     }
+    ],
+    "informed_entity": [
+     {
+      "agency_id": "",
+      "route_id": "94",
+      "route_type": 0,
+      "trip": null,
+      "stop_id": "TEGEDUN2",
+      "direction_id": 0
+     }
+    ],
+    "cause": 10,
+    "effect": 4,
+    "url": null,
+    "header_text": {
+     "translation": [
+      {
+       "text": "DETOUR",
+       "language": "en"
+      }
+     ]
+    },
+    "description_text": {
+     "translation": [
+      {
+       "text": "Route 94 Eastbound is on detour between Dundas at Egerton and Dundas at Highbury.\r\n\r\nThe following detour will be in place during this time:\r\n\r\nEast on Dundas,\r\nR-Egerton,\r\nL-Florence,\r\nL-Highbury,\r\nR-Dundas,\r\nto regular route\r\n\r\nThe following stops will be closed:\r\nDundas at Kellogg Station EB \r\nDundas at Eleanor Station EB\r\nDundas at Highbury EB \r\n\r\nAlternate stops can be found at:\r\nEgerton south of Dundas SB (Temp Stop)\r\nDundas west of Florence EB (Temp Stop)\r\nFlorence at Eleanor EB",
+       "language": "en"
+      }
+     ]
+    },
+    "tts_header_text": {
+     "translation": [
+      {
+       "text": "DETOUR",
+       "language": "en"
+      }
+     ]
+    },
+    "tts_description_text": {
+     "translation": [
+      {
+       "text": "Detour on Route 94 Eastbound at Dundas and Egerton",
+       "language": "en"
+      }
+     ]
+    },
+    "severity_level": 3,
+    "image": null,
+    "image_alternative_text": null,
+    "cause_detail": {
+     "translation": [
+      {
+       "text": "Construction",
+       "language": "en"
+      }
+     ]
+    },
+    "effect_detail": {
+     "translation": [
+      {
+       "text": "Detour",
+       "language": "en"
+      }
+     ]
+    }
+   },
+   "shape": null,
+   "trip": null,
+   "route": null,
+   "stop": null
+  }
+ ]
+}

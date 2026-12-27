@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Late Again: every London, Ontario bus, live</title>
+  <meta name="description" content="A tiny live model of every city bus in London, Ontario, and an honest record of how late they run.">
+  <meta name="theme-color" content="#173A34">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%23173A34'/%3E%3Crect x='2' y='5' width='12' height='6' rx='1' fill='%23FB7F1E'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <canvas id="map" tabindex="0" role="img" aria-label="Live map of buses. Arrow keys pan, plus and minus zoom. The All buses tab has the same information as text."></canvas>
+
+  <header>
+    <h1>Late Again</h1>
+    <p>Every city bus in London, Ontario, about a minute ago</p>
+    <p id="status" role="status">Connecting</p>
+  </header>
+
+  <div id="controls">
+    <label>Route <select id="route"><option value="">All routes</option></select></label>
+    <button type="button" data-view="city">City</button>
+    <button type="button" data-view="campus">Campus</button>
+    <span class="zoom"><button type="button" data-zoom="1.6" aria-label="Zoom in">+</button><button type="button" data-zoom="0.625" aria-label="Zoom out">−</button></span>
+  </div>
+
+  <main id="panel">
+    <div role="tablist" aria-label="Views">
+      <button role="tab" id="tab-now" aria-controls="view" aria-selected="true">Late now</button>
+      <button role="tab" id="tab-receipts" aria-controls="view" aria-selected="false" tabindex="-1">Receipts</button>
+      <button role="tab" id="tab-list" aria-controls="view" aria-selected="false" tabindex="-1">All buses</button>
+      <button type="button" id="fold" aria-expanded="true" aria-controls="view">Hide</button>
+    </div>
+    <div id="scroll">
+    <div id="view" role="tabpanel" aria-labelledby="tab-now" tabindex="-1"></div>
+    <footer>
+      Unofficial. Not run or endorsed by London Transit. Bus data comes from
+      <a href="https://www.londontransit.ca/open-data/" rel="noopener">London Transit’s open data</a> under its
+      <a href="https://www.londontransit.ca/open-data/ltcs-open-data-terms-of-use/" rel="noopener">Terms of Use</a>, with no warranty.
+      Map © <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap contributors</a>. Some building heights and most trees are estimated.
+    </footer>
+    </div>
+  </main>
+  <ul id="legend" aria-label="Bus colours"></ul>
+  <noscript>This map needs JavaScript.</noscript>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

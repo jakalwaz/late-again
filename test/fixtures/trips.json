@@ -1,0 +1,1092 @@
+{
+ "header": {
+  "gtfs_realtime_version": "2.0",
+  "incrementality": 0,
+  "timestamp": 1798073470
+ },
+ "entity": [
+  {
+   "id": "2317765",
+   "is_deleted": false,
+   "trip_update": {
+    "trip": {
+     "trip_id": "2317765",
+     "start_time": "19:52:00",
+     "start_date": "20261223",
+     "schedule_relationship": 0,
+     "route_id": "13",
+     "direction_id": 1
+    },
+    "stop_time_update": [
+     {
+      "stop_sequence": 1,
+      "arrival": {
+       "delay": 0,
+       "time": 1798073520,
+       "uncertainty": 0,
+       "schedule_time": 1798073520
+      },
+      "departure": {
+       "delay": 0,
+       "time": 1798073520,
+       "uncertainty": 0,
+       "schedule_time": 1798073520
+      },
+      "stop_id": "MASOSTO4",
+      "schedule_relationship": 0,
+      "stop_time_properties": {
+       "assigned_stop_id": "",
+       "stop_headsign": {
+        "translation": [
+         {
+          "text": "",
+          "language": "en"
+         }
+        ]
+       },
+       "pickup_type": 0,
+       "drop_off_type": 1,
+       "shape_dist_traveled": 0
+      },
+      "departure_occupancy_status": 0
+     },
+     {
+      "stop_sequence": 2,
+      "arrival": {
+       "delay": -7,
+       "time": 1798073588,
+       "uncertainty": 0,
+       "schedule_time": 1798073595
+      },
+      "departure": {
+       "delay": -7,
+       "time": 1798073588,
+       "uncertainty": 0,
+       "schedule_time": 1798073595
+      },
+      "stop_id": "RICHJACK",
+      "schedule_relationship": 0,
+      "stop_time_properties": {
+       "assigned_stop_id": "",
+       "stop_headsign": {
+        "translation": [
+         {
+          "text": "",
+          "language": "en"
+         }
+        ]
+       },
+       "pickup_type": 0,
+       "drop_off_type": 0,
+       "shape_dist_traveled": 0
+      },
+      "departure_occupancy_status": 0
+     },
+     {
+      "stop_sequence": 3,
+      "arrival": {
+       "delay": -17,
+       "time": 1798073621,
+       "uncertainty": 0,
+       "schedule_time": 1798073638
+      },
+      "departure": {
+       "delay": -17,
+       "time": 1798073621,
+       "uncertainty": 0,
+       "schedule_time": 1798073638
+      },
+      "stop_id": "RICHSHAV",
+      "schedule_relationship": 0,
+      "stop_time_properties": {
+       "assigned_stop_id": "",
+       "stop_headsign": {
+        "translation": [
+         {
+          "text": "",
+          "language": "en"
+         }
+        ]
+       },
+       "pickup_type": 0,
+       "drop_off_type": 0,
+       "shape_dist_traveled": 0
+      },
+      "departure_occupancy_status": 0
+     },
+     {
+      "stop_sequence": 4,
+      "arrival": {
+       "delay": -31,
+       "time": 1798073657,
+       "uncertainty": 0,
+       "schedule_time": 1798073688
+      },
+      "departure": {
+       "delay": -31,
+       "time": 1798073657,
+       "uncertainty": 0,
+       "schedule_time": 1798073688
+      },
+      "stop_id": "RICHWES2",
+      "schedule_relationship": 0,
+      "stop_time_properties": {
+       "assigned_stop_id": "",
+       "stop_headsign": {
+        "translation": [
+         {
+          "text": "",
+          "language": "en"
+         }
+        ]
+       },
+       "pickup_type": 0,
+       "drop_off_type": 0,
+       "shape_dist_traveled": 0
+      },
+      "departure_occupancy_status": 0
+     },
+     {
+      "stop_sequence": 5,
+      "arrival": {
+       "delay": -28,
+       "time": 1798073685,
+       "uncertainty": 0,
+       "schedule_time": 1798073713
+      },
+      "departure": {
+       "delay": -28,
+       "time": 1798073685,
+       "uncertainty": 0,
+       "schedule_time": 1798073713
+      },
+      "stop_id": "RICHWES4",
+      "schedule_relationship": 0,
+      "stop_time_properties": {
+       "assigned_stop_id": "",
+       "stop_headsign": {
+        "translation": [
+         {
+          "text": "",
+          "language": "en"
+         }
+        ]
+       },
+       "pickup_type": 0,
+       "drop_off_type": 0,
+       "shape_dist_traveled": 0
+      },
+      "departure_occupancy_status": 0
+     },
+     {
+      "stop_sequence": 6,
+      "arrival": {
+       "delay": -35,
+       "time": 1798073715,
+       "uncertainty": 0,
+       "schedule_time": 1798073750
+      },
+      "departure": {
+       "delay": -35,
+       "time": 1798073715,
+       "uncertainty": 0,
+       "schedule_time": 1798073750
+      },
+      "stop_id": "RICHWYND",
+      "schedule_relationship": 0,
+      "stop_time_properties": {
+       "assigned_stop_id": "",
+       "stop_headsign": {
+        "translation": [
+         {
+          "text": "",
+          "language": "en"
+         }
+        ]
+       },
+       "pickup_type": 0,
+       "drop_off_type": 0,
+       "shape_dist_traveled": 0
+      },
+      "departure_occupancy_status": 0
+     },
+     {
+      "stop_sequence": 7,
+      "arrival": {
+       "delay": -66,
+       "time": 1798073764,
+       "uncertainty": 0,
+       "schedule_time": 1798073830
+      },
+      "departure": {
+       "delay": -66,
+       "time": 1798073764,
+       "uncertainty": 0,
+       "schedule_time": 1798073830
+      },
+      "stop_id": "WINDRIC2",
+      "schedule_relationship": 0,
+      "stop_time_properties": {
+       "assigned_stop_id": "",
+       "stop_headsign": {
+        "translation": [
+         {
+          "text": "",
+          "language": "en"
+         }
+        ]
+       },
+       "pickup_type": 0,
+       "drop_off_type": 0,
+       "shape_dist_traveled": 0
+      },
+      "departure_occupancy_status": 0
+     },
+     {
+      "stop_sequence": 8,
+      "arrival": {
+       "delay": -68,
+       "time": 1798073811,
+       "uncertainty": 0,
+       "schedule_time": 1798073879
+      },
+      "departure": {
+       "delay": -68,
+       "time": 1798073811,
+       "uncertainty": 0,
+       "schedule_time": 1798073879
+      },
+      "stop_id": "PERTWIN2",
+      "schedule_relationship": 0,
+      "stop_time_properties": {
+       "assigned_stop_id": "",
+       "stop_headsign": {
+        "translation": [
+         {
+          "text": "",
+          "language": "en"
+         }
+        ]
+       },
+       "pickup_type": 0,
+       "drop_off_type": 0,
+       "shape_dist_traveled": 0
+      },
+      "departure_occupancy_status": 0
+     },
+     {
+      "stop_sequence": 30,
+      "arrival": null,
+      "departure": null,
+      "stop_id": "WELLCOLG",
+      "schedule_relationship": 1,
+      "stop_time_properties": {
+       "assigned_stop_id": "",
+       "stop_headsign": {
+        "translation": [
+         {
+          "text": "",
+          "language": "en"
+         }
+        ]
+       },
+       "pickup_type": 0,
+       "drop_off_type": 0,
+       "shape_dist_traveled": 0
+      },
+      "departure_occupancy_status": 0
+     },
+     {
+      "stop_sequence": 33,
+      "arrival": null,
+      "departure": null,
+      "stop_id": "WELLCOM4",
+      "schedule_relationship": 1,
+      "stop_time_properties": {
+       "assigned_stop_id": "",
+       "stop_headsign": {
+        "translation": [
+         {
+          "text": "",
+          "language": "en"
+         }
+        ]
+       },
+       "pickup_type": 0,
+       "drop_off_type": 0,
+       "shape_dist_traveled": 0
+      },
+      "departure_occupancy_status": 0
+     },
+     {
+      "stop_sequence": 65,
+      "arrival": null,
+      "departure": null,
+      "stop_id": "WELLBRA2",
+      "schedule_relationship": 1,
+      "stop_time_properties": {
+       "assigned_stop_id": "",
+       "stop_headsign": {
+        "translation": [
+         {
+          "text": "",
+          "language": "en"
+         }
+        ]
+       },
+       "pickup_type": 0,
+       "drop_off_type": 0,
+       "shape_dist_traveled": 0
+      },
+      "departure_occupancy_status": 0
+     }
+    ],
+    "vehicle": {
+     "id": "3031",
+     "label": "31",
+     "license_plate": ""
+    },
+    "timestamp": 1798073467,
+    "delay": 0,
+    "trip_properties": {
+     "trip_id": "2317765",
+     "start_date": "20261223",
+     "start_time": "19:52:00",
+     "shape_id": "0",
+     "route_id": "13",
+     "trip_headsign": {
+      "translation": [
+       {
+        "text": "13A White Oaks Mall via Westminster Park",
+        "language": "en"
+       }
+      ]
+     },
+     "trip_short_name": {
+      "translation": [
+       {
+        "text": "WhiteOaks Mall via Westminste",
+        "language": "en"
+       }
+      ]
+     },
+     "block_id": "1000755",
+     "block_abbr": "1303"
+    },
+    "vehicle_properties": {
+     "wheelchair_accessible": 0,
+     "bikes_allowed": 0
+    },
+    "replaced_by_trip_id": [
+     "0"
+    ]
+   },
+   "vehicle": null,
+   "alert": null,
+   "shape": null,
+   "trip": null,
+   "route": null,
+   "stop": null
+  },
+  {
+   "id": "2320490",
+   "is_deleted": false,
+   "trip_update": {
+    "trip": {
+     "trip_id": "2320490",
+     "start_time": "19:30:00",
+     "start_date": "20261223",
+     "schedule_relationship": 0,
+     "route_id": "27",
+     "direction_id": 0
+    },
+    "stop_time_update": [
+     {
+      "stop_sequence": 14,
+      "arrival": {
+       "delay": 15,
+       "time": 1798073189,
+       "uncertainty": 0,
+       "schedule_time": 1798073174
+      },
+      "departure": {
+       "delay": 15,
+       "time": 1798073189,
+       "uncertainty": 0,
+       "schedule_time": 1798073174
+      },
+      "stop_id": "UNIVSUN1",
+      "schedule_relationship": 0,
+      "stop_time_properties": {
+       "assigned_stop_id": "",
+       "stop_headsign": {
+        "translation": [
+         {
+          "text": "",
+          "language": "en"
+         }
+        ]
+       },
+       "pickup_type": 0,
+       "drop_off_type": 0,
+       "shape_dist_traveled": 0
+      },
+      "departure_occupancy_status": 0
+     },
+     {
+      "stop_sequence": 15,
+      "arrival": {
+       "delay": 7,
+       "time": 1798073248,
+       "uncertainty": 0,
+       "schedule_time": 1798073241
+      },
+      "departure": {
+       "delay": 7,
+       "time": 1798073248,
+       "uncertainty": 0,
+       "schedule_time": 1798073241
+      },
+      "stop_id": "UNIVRIC1",
+      "schedule_relationship": 0,
+      "stop_time_properties": {
+       "assigned_stop_id": "",
+       "stop_headsign": {
+        "translation": [
+         {
+          "text": "",
+          "language": "en"
+         }
+        ]
+       },
+       "pickup_type": 0,
+       "drop_off_type": 0,
+       "shape_dist_traveled": 0
+      },
+      "departure_occupancy_status": 0
+     },
+     {
+      "stop_sequence": 16,
+      "arrival": {
+       "delay": 1,
+       "time": 1798073310,
+       "uncertainty": 0,
+       "schedule_time": 1798073309
+      },
+      "departure": {
+       "delay": 1,
+       "time": 1798073310,
+       "uncertainty": 0,
+       "schedule_time": 1798073309
+      },
+      "stop_id": "HURORIC1",
+      "schedule_relationship": 0,
+      "stop_time_properties": {
+       "assigned_stop_id": "",
+       "stop_headsign": {
+        "translation": [
+         {
+          "text": "",
+          "language": "en"
+         }
+        ]
+       },
+       "pickup_type": 0,
+       "drop_off_type": 0,
+       "shape_dist_traveled": 0
+      },
+      "departure_occupancy_status": 0
+     },
+     {
+      "stop_sequence": 17,
+      "arrival": {
+       "delay": -11,
+       "time": 1798073364,
+       "uncertainty": 0,
+       "schedule_time": 1798073375
+      },
+      "departure": {
+       "delay": -11,
+       "time": 1798073364,
+       "uncertainty": 0,
+       "schedule_time": 1798073375
+      },
+      "stop_id": "HUROWAT1",
+      "schedule_relationship": 0,
+      "stop_time_properties": {
+       "assigned_stop_id": "",
+       "stop_headsign": {
+        "translation": [
+         {
+          "text": "",
+          "language": "en"
+         }
+        ]
+       },
+       "pickup_type": 0,
+       "drop_off_type": 0,
+       "shape_dist_traveled": 0
+      },
+      "departure_occupancy_status": 0
+     },
+     {
+      "stop_sequence": 18,
+      "arrival": {
+       "delay": -12,
+       "time": 1798073409,
+       "uncertainty": 0,
+       "schedule_time": 1798073421
+      },
+      "departure": {
+       "delay": -12,
+       "time": 1798073409,
+       "uncertainty": 0,
+       "schedule_time": 1798073421
+      },
+      "stop_id": "HUROCOLB",
+      "schedule_relationship": 0,
+      "stop_time_properties": {
+       "assigned_stop_id": "",
+       "stop_headsign": {
+        "translation": [
+         {
+          "text": "",
+          "language": "en"
+         }
+        ]
+       },
+       "pickup_type": 0,
+       "drop_off_type": 0,
+       "shape_dist_traveled": 0
+      },
+      "departure_occupancy_status": 0
+     },
+     {
+      "stop_sequence": 19,
+      "arrival": {
+       "delay": -10,
+       "time": 1798073478,
+       "uncertainty": 0,
+       "schedule_time": 1798073488
+      },
+      "departure": {
+       "delay": -10,
+       "time": 1798073478,
+       "uncertainty": 0,
+       "schedule_time": 1798073488
+      },
+      "stop_id": "MAITREGE",
+      "schedule_relationship": 0,
+      "stop_time_properties": {
+       "assigned_stop_id": "",
+       "stop_headsign": {
+        "translation": [
+         {
+          "text": "",
+          "language": "en"
+         }
+        ]
+       },
+       "pickup_type": 0,
+       "drop_off_type": 0,
+       "shape_dist_traveled": 0
+      },
+      "departure_occupancy_status": 0
+     },
+     {
+      "stop_sequence": 20,
+      "arrival": {
+       "delay": -3,
+       "time": 1798073534,
+       "uncertainty": 0,
+       "schedule_time": 1798073537
+      },
+      "departure": {
+       "delay": -3,
+       "time": 1798073534,
+       "uncertainty": 0,
+       "schedule_time": 1798073537
+      },
+      "stop_id": "REGEWILL",
+      "schedule_relationship": 0,
+      "stop_time_properties": {
+       "assigned_stop_id": "",
+       "stop_headsign": {
+        "translation": [
+         {
+          "text": "",
+          "language": "en"
+         }
+        ]
+       },
+       "pickup_type": 0,
+       "drop_off_type": 0,
+       "shape_dist_traveled": 0
+      },
+      "departure_occupancy_status": 0
+     },
+     {
+      "stop_sequence": 21,
+      "arrival": {
+       "delay": 0,
+       "time": 1798073640,
+       "uncertainty": 0,
+       "schedule_time": 1798073640
+      },
+      "departure": {
+       "delay": 0,
+       "time": 1798073640,
+       "uncertainty": 0,
+       "schedule_time": 1798073640
+      },
+      "stop_id": "ADELHUR1",
+      "schedule_relationship": 0,
+      "stop_time_properties": {
+       "assigned_stop_id": "",
+       "stop_headsign": {
+        "translation": [
+         {
+          "text": "",
+          "language": "en"
+         }
+        ]
+       },
+       "pickup_type": 0,
+       "drop_off_type": 0,
+       "shape_dist_traveled": 0
+      },
+      "departure_occupancy_status": 0
+     }
+    ],
+    "vehicle": {
+     "id": "3036",
+     "label": "36",
+     "license_plate": ""
+    },
+    "timestamp": 1798073450,
+    "delay": 0,
+    "trip_properties": {
+     "trip_id": "2320490",
+     "start_date": "20261223",
+     "start_time": "19:30:00",
+     "shape_id": "0",
+     "route_id": "27",
+     "trip_headsign": {
+      "translation": [
+       {
+        "text": "Fanshawe College via Western University",
+        "language": "en"
+       }
+      ]
+     },
+     "trip_short_name": {
+      "translation": [
+       {
+        "text": "Fanshawe College via Huron",
+        "language": "en"
+       }
+      ]
+     },
+     "block_id": "1000810",
+     "block_abbr": "2706"
+    },
+    "vehicle_properties": {
+     "wheelchair_accessible": 0,
+     "bikes_allowed": 0
+    },
+    "replaced_by_trip_id": [
+     "0"
+    ]
+   },
+   "vehicle": null,
+   "alert": null,
+   "shape": null,
+   "trip": null,
+   "route": null,
+   "stop": null
+  },
+  {
+   "id": "2317765",
+   "is_deleted": false,
+   "trip_update": {
+    "trip": {
+     "trip_id": "2317765",
+     "start_time": "19:52:00",
+     "start_date": "20261223",
+     "schedule_relationship": 0,
+     "route_id": "13",
+     "direction_id": 1
+    },
+    "stop_time_update": [
+     {
+      "stop_sequence": 1,
+      "arrival": {
+       "delay": 0,
+       "time": 1798073520,
+       "uncertainty": 0,
+       "schedule_time": 1798073520
+      },
+      "departure": {
+       "delay": 0,
+       "time": 1798073520,
+       "uncertainty": 0,
+       "schedule_time": 1798073520
+      },
+      "stop_id": "MASOSTO4",
+      "schedule_relationship": 0,
+      "stop_time_properties": {
+       "assigned_stop_id": "",
+       "stop_headsign": {
+        "translation": [
+         {
+          "text": "",
+          "language": "en"
+         }
+        ]
+       },
+       "pickup_type": 0,
+       "drop_off_type": 1,
+       "shape_dist_traveled": 0
+      },
+      "departure_occupancy_status": 0
+     },
+     {
+      "stop_sequence": 2,
+      "arrival": {
+       "delay": -7,
+       "time": 1798073588,
+       "uncertainty": 0,
+       "schedule_time": 1798073595
+      },
+      "departure": {
+       "delay": -7,
+       "time": 1798073588,
+       "uncertainty": 0,
+       "schedule_time": 1798073595
+      },
+      "stop_id": "RICHJACK",
+      "schedule_relationship": 0,
+      "stop_time_properties": {
+       "assigned_stop_id": "",
+       "stop_headsign": {
+        "translation": [
+         {
+          "text": "",
+          "language": "en"
+         }
+        ]
+       },
+       "pickup_type": 0,
+       "drop_off_type": 0,
+       "shape_dist_traveled": 0
+      },
+      "departure_occupancy_status": 0
+     },
+     {
+      "stop_sequence": 3,
+      "arrival": {
+       "delay": -17,
+       "time": 1798073621,
+       "uncertainty": 0,
+       "schedule_time": 1798073638
+      },
+      "departure": {
+       "delay": -17,
+       "time": 1798073621,
+       "uncertainty": 0,
+       "schedule_time": 1798073638
+      },
+      "stop_id": "RICHSHAV",
+      "schedule_relationship": 0,
+      "stop_time_properties": {
+       "assigned_stop_id": "",
+       "stop_headsign": {
+        "translation": [
+         {
+          "text": "",
+          "language": "en"
+         }
+        ]
+       },
+       "pickup_type": 0,
+       "drop_off_type": 0,
+       "shape_dist_traveled": 0
+      },
+      "departure_occupancy_status": 0
+     },
+     {
+      "stop_sequence": 4,
+      "arrival": {
+       "delay": -31,
+       "time": 1798073657,
+       "uncertainty": 0,
+       "schedule_time": 1798073688
+      },
+      "departure": {
+       "delay": -31,
+       "time": 1798073657,
+       "uncertainty": 0,
+       "schedule_time": 1798073688
+      },
+      "stop_id": "RICHWES2",
+      "schedule_relationship": 0,
+      "stop_time_properties": {
+       "assigned_stop_id": "",
+       "stop_headsign": {
+        "translation": [
+         {
+          "text": "",
+          "language": "en"
+         }
+        ]
+       },
+       "pickup_type": 0,
+       "drop_off_type": 0,
+       "shape_dist_traveled": 0
+      },
+      "departure_occupancy_status": 0
+     },
+     {
+      "stop_sequence": 5,
+      "arrival": {
+       "delay": -28,
+       "time": 1798073685,
+       "uncertainty": 0,
+       "schedule_time": 1798073713
+      },
+      "departure": {
+       "delay": -28,
+       "time": 1798073685,
+       "uncertainty": 0,
+       "schedule_time": 1798073713
+      },
+      "stop_id": "RICHWES4",
+      "schedule_relationship": 0,
+      "stop_time_properties": {
+       "assigned_stop_id": "",
+       "stop_headsign": {
+        "translation": [
+         {
+          "text": "",
+          "language": "en"
+         }
+        ]
+       },
+       "pickup_type": 0,
+       "drop_off_type": 0,
+       "shape_dist_traveled": 0
+      },
+      "departure_occupancy_status": 0
+     },
+     {
+      "stop_sequence": 6,
+      "arrival": {
+       "delay": -35,
+       "time": 1798073715,
+       "uncertainty": 0,
+       "schedule_time": 1798073750
+      },
+      "departure": {
+       "delay": -35,
+       "time": 1798073715,
+       "uncertainty": 0,
+       "schedule_time": 1798073750
+      },
+      "stop_id": "RICHWYND",
+      "schedule_relationship": 0,
+      "stop_time_properties": {
+       "assigned_stop_id": "",
+       "stop_headsign": {
+        "translation": [
+         {
+          "text": "",
+          "language": "en"
+         }
+        ]
+       },
+       "pickup_type": 0,
+       "drop_off_type": 0,
+       "shape_dist_traveled": 0
+      },
+      "departure_occupancy_status": 0
+     },
+     {
+      "stop_sequence": 7,
+      "arrival": {
+       "delay": -66,
+       "time": 1798073764,
+       "uncertainty": 0,
+       "schedule_time": 1798073830
+      },
+      "departure": {
+       "delay": -66,
+       "time": 1798073764,
+       "uncertainty": 0,
+       "schedule_time": 1798073830
+      },
+      "stop_id": "WINDRIC2",
+      "schedule_relationship": 0,
+      "stop_time_properties": {
+       "assigned_stop_id": "",
+       "stop_headsign": {
+        "translation": [
+         {
+          "text": "",
+          "language": "en"
+         }
+        ]
+       },
+       "pickup_type": 0,
+       "drop_off_type": 0,
+       "shape_dist_traveled": 0
+      },
+      "departure_occupancy_status": 0
+     },
+     {
+      "stop_sequence": 8,
+      "arrival": {
+       "delay": -68,
+       "time": 1798073811,
+       "uncertainty": 0,
+       "schedule_time": 1798073879
+      },
+      "departure": {
+       "delay": -68,
+       "time": 1798073811,
+       "uncertainty": 0,
+       "schedule_time": 1798073879
+      },
+      "stop_id": "PERTWIN2",
+      "schedule_relationship": 0,
+      "stop_time_properties": {
+       "assigned_stop_id": "",
+       "stop_headsign": {
+        "translation": [
+         {
+          "text": "",
+          "language": "en"
+         }
+        ]
+       },
+       "pickup_type": 0,
+       "drop_off_type": 0,
+       "shape_dist_traveled": 0
+      },
+      "departure_occupancy_status": 0
+     },
+     {
+      "stop_sequence": 30,
+      "arrival": null,
+      "departure": null,
+      "stop_id": "WELLCOLG",
+      "schedule_relationship": 1,
+      "stop_time_properties": {
+       "assigned_stop_id": "",
+       "stop_headsign": {
+        "translation": [
+         {
+          "text": "",
+          "language": "en"
+         }
+        ]
+       },
+       "pickup_type": 0,
+       "drop_off_type": 0,
+       "shape_dist_traveled": 0
+      },
+      "departure_occupancy_status": 0
+     },
+     {
+      "stop_sequence": 33,
+      "arrival": null,
+      "departure": null,
+      "stop_id": "WELLCOM4",
+      "schedule_relationship": 1,
+      "stop_time_properties": {
+       "assigned_stop_id": "",
+       "stop_headsign": {
+        "translation": [
+         {
+          "text": "",
+          "language": "en"
+         }
+        ]
+       },
+       "pickup_type": 0,
+       "drop_off_type": 0,
+       "shape_dist_traveled": 0
+      },
+      "departure_occupancy_status": 0
+     },
+     {
+      "stop_sequence": 65,
+      "arrival": null,
+      "departure": null,
+      "stop_id": "WELLBRA2",
+      "schedule_relationship": 1,
+      "stop_time_properties": {
+       "assigned_stop_id": "",
+       "stop_headsign": {
+        "translation": [
+         {
+          "text": "",
+          "language": "en"
+         }
+        ]
+       },
+       "pickup_type": 0,
+       "drop_off_type": 0,
+       "shape_dist_traveled": 0
+      },
+      "departure_occupancy_status": 0
+     }
+    ],
+    "vehicle": {
+     "id": "3031",
+     "label": "31",
+     "license_plate": ""
+    },
+    "timestamp": 1798073467,
+    "delay": 0,
+    "trip_properties": {
+     "trip_id": "2317765",
+     "start_date": "20261223",
+     "start_time": "19:52:00",
+     "shape_id": "0",
+     "route_id": "13",
+     "trip_headsign": {
+      "translation": [
+       {
+        "text": "13A White Oaks Mall via Westminster Park",
+        "language": "en"
+       }
+      ]
+     },
+     "trip_short_name": {
+      "translation": [
+       {
+        "text": "WhiteOaks Mall via Westminste",
+        "language": "en"
+       }
+      ]
+     },
+     "block_id": "1000755",
+     "block_abbr": "1303"
+    },
+    "vehicle_properties": {
+     "wheelchair_accessible": 0,
+     "bikes_allowed": 0
+    },
+    "replaced_by_trip_id": [
+     "0"
+    ]
+   },
+   "vehicle": null,
+   "alert": null,
+   "shape": null,
+   "trip": null,
+   "route": null,
+   "stop": null
+  }
+ ]
+}

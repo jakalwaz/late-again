@@ -1,0 +1,89 @@
+{
+ "header": {
+  "gtfs_realtime_version": "2.0",
+  "incrementality": 0,
+  "timestamp": 1798073470
+ },
+ "entity": [
+  {
+   "id": "31",
+   "is_deleted": false,
+   "trip_update": null,
+   "vehicle": {
+    "trip": {
+     "trip_id": "2317765",
+     "start_time": "",
+     "start_date": "20261223",
+     "schedule_relationship": 0,
+     "route_id": "13",
+     "direction_id": 1
+    },
+    "position": {
+     "latitude": 43.02576,
+     "longitude": -81.28154,
+     "bearing": 153,
+     "odometer": 0,
+     "speed": 0
+    },
+    "current_stop_sequence": 1,
+    "current_status": 1,
+    "timestamp": 1798073467,
+    "congestion_level": 0,
+    "stop_id": "MASOSTO4",
+    "vehicle": {
+     "id": "3031",
+     "label": "31",
+     "license_plate": ""
+    },
+    "occupancy_status": 0,
+    "occupancy_percentage": 0,
+    "multi_carriage_details": []
+   },
+   "alert": null,
+   "shape": null,
+   "trip": null,
+   "route": null,
+   "stop": null
+  },
+  {
+   "id": "36",
+   "is_deleted": false,
+   "trip_update": null,
+   "vehicle": {
+    "trip": {
+     "trip_id": "2320490",
+     "start_time": "",
+     "start_date": "20261223",
+     "schedule_relationship": 0,
+     "route_id": "27",
+     "direction_id": 0
+    },
+    "position": {
+     "latitude": 43.00929,
+     "longitude": -81.25145,
+     "bearing": 68,
+     "odometer": 0,
+     "speed": 2.2352
+    },
+    "current_stop_sequence": 21,
+    "current_status": 2,
+    "timestamp": 1798073450,
+    "congestion_level": 0,
+    "stop_id": "ADELHUR1",
+    "vehicle": {
+     "id": "3036",
+     "label": "36",
+     "license_plate": ""
+    },
+    "occupancy_status": 1,
+    "occupancy_percentage": 0,
+    "multi_carriage_details": []
+   },
+   "alert": null,
+   "shape": null,
+   "trip": null,
+   "route": null,
+   "stop": null
+  }
+ ]
+}
